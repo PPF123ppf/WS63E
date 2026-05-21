@@ -1,0 +1,13 @@
+﻿# Build artifacts
+CMakeFiles/
+CMakeCache.txt
+temp/
+
+# External SDK (not part of this project)
+fbb_ws63-master/
+fbb_ws63_repo/
+fbb_headers/
+sdk/
+sdk_headers/
+firmware/
+near-link-dk/

@@ -1,0 +1,26 @@
+config SAMPLE_SUPPORT_SMART_LIGHTING
+    bool
+    prompt "Support SMART_LIGHTING (Radar + SK6805 LED)."
+    default n
+    depends on ENABLE_PERIPHERAL_SAMPLE
+    help
+        Smart Lighting: radar-based human presence detection
+        with on-board SK6805-EC20 RGB LED auto control.
+
+config SAMPLE_SUPPORT_FALL_DETECT
+    bool
+    prompt "Support FALL_DETECT — Server (Detection end)."
+    default n
+    depends on ENABLE_PERIPHERAL_SAMPLE
+    help
+        Fall detection server: radar + SLE server.
+        Detects falls using radar frame data and sends SLE alerts.
+
+config SAMPLE_SUPPORT_FALL_ALARM
+    bool
+    prompt "Support FALL_ALARM — Client (Alarm end)."
+    default n
+    depends on ENABLE_PERIPHERAL_SAMPLE
+    help
+        Fall detection client: SLE client + LED flash + buzzer.
+        Receives fall alerts from server via SLE。
